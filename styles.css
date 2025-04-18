@@ -1,0 +1,77 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.download-controls {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#downloadAll {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.asset-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.asset-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: center;
+}
+
+.asset-card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.asset-card .asset-info {
+  margin-top: 10px;
+}
+
+.asset-card .asset-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.asset-card .asset-description {
+  color: #666;
+  font-size: 0.9em;
+  margin-bottom: 10px;
+}
+
+.asset-card .download-btn {
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.asset-card .asset-creator {
+  color: #888;
+  font-size: 0.8em;
+  margin-top: 5px;
+  font-style: italic;
+}
